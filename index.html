@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For London</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Memory Game</h1>
+            <p class="subtitle">A little gift for you</p>
+        </header>
+
+        <main class="game-board" id="gameBoard">
+            <!-- Cards will be injected here by JS -->
+        </main>
+
+        <div class="status-bar">
+            <span>Moves: <span id="moveCount">0</span></span>
+            <button id="restartBtn" class="icon-btn" aria-label="Restart Game">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 12"/><path d="M3 3v9h9"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <div id="victoryModal" class="modal hidden">
+        <div class="modal-content">
+            <h2 class="chinese-text">太棒了!</h2>
+            <h3 id="victoryMessage">You are special!</h3>
+            <div class="animation-container" id="animationContainer"></div>
+            <button id="playAgainBtn" class="primary-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
